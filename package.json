@@ -1,0 +1,19 @@
+{
+  "name": "roblox-2016-clone",
+  "version": "1.0.0",
+  "description": "Self-hosted 2016 Roblox style web app clone",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "roblox",
+    "express",
+    "self-hosted"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

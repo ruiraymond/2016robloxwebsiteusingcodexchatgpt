@@ -1,0 +1,234 @@
+:root {
+  --roblox-blue: #1b57a6;
+  --roblox-blue-dark: #11407d;
+  --roblox-bg: #f1f4f9;
+  --panel: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #d7dfec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--roblox-bg);
+  color: var(--text);
+}
+
+.topbar {
+  background: linear-gradient(to bottom, #2a6dc3, var(--roblox-blue));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  border-bottom: 2px solid #0e3468;
+}
+
+.brand {
+  font-weight: 900;
+  letter-spacing: 1px;
+  font-size: 1.3rem;
+}
+
+.main-nav {
+  display: flex;
+  gap: 18px;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 18px;
+  padding: 18px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.sidebar,
+.content,
+.profile-card,
+.hero,
+.games-grid > article,
+.modal-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.sidebar {
+  padding: 14px;
+}
+
+.profile-card {
+  padding: 14px;
+  text-align: center;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.menu {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li a {
+  display: block;
+  padding: 8px 10px;
+  text-decoration: none;
+  color: #134b92;
+  border-radius: 3px;
+}
+
+.menu li a:hover {
+  background: #e7eefb;
+}
+
+.content {
+  padding: 14px;
+}
+
+.hero {
+  background: linear-gradient(180deg, #fdfefe 0%, #ebf2ff 100%);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  margin: 0 0 10px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 12px;
+}
+
+.games-grid > article {
+  overflow: hidden;
+}
+
+.games-grid img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+
+.game-info {
+  padding: 10px;
+}
+
+.game-title {
+  margin: 0 0 4px;
+  font-size: 0.95rem;
+}
+
+.game-meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.btn {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: transparent;
+  color: #fff;
+  border-radius: 4px;
+  padding: 7px 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-accent {
+  background: #fff;
+  color: var(--roblox-blue-dark);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 40, 0.5);
+  display: grid;
+  place-items: center;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-card {
+  width: min(90vw, 360px);
+  padding: 16px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  border: 0;
+  background: transparent;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+input {
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+
+.full {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid var(--roblox-blue);
+  background: var(--roblox-blue);
+  color: #fff;
+}
+
+.auth-message {
+  min-height: 20px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 860px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .main-nav {
+    display: none;
+  }
+}

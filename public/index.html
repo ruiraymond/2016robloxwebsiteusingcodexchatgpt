@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roblox 2016 Clone</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">ROBLOX</div>
+      <nav class="main-nav">
+        <a href="#">Games</a>
+        <a href="#">Catalog</a>
+        <a href="#">Develop</a>
+        <a href="#">Forum</a>
+      </nav>
+      <div class="auth-actions">
+        <button id="open-login" class="btn">Login</button>
+        <button id="open-register" class="btn btn-accent">Sign Up</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="profile-card">
+          <img src="assets/avatar-placeholder.svg" alt="Avatar placeholder" class="avatar" />
+          <h3 id="profile-name">Guest</h3>
+          <p class="muted">Builder's Club not active</p>
+        </div>
+
+        <ul class="menu">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Profile</a></li>
+          <li><a href="#">Friends</a></li>
+          <li><a href="#">Messages</a></li>
+          <li><a href="#">Inventory</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <section class="hero">
+          <h1>Featured Games</h1>
+          <p>Classic Roblox 2016-inspired layout with local self-hosted login and registration.</p>
+        </section>
+
+        <section>
+          <h2 class="section-title">Games</h2>
+          <div class="games-grid" id="games-grid"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <button id="close-modal" class="close-btn" aria-label="Close">×</button>
+        <h3 id="modal-title">Login</h3>
+        <form id="auth-form">
+          <label>
+            Username
+            <input type="text" id="username" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password" required />
+          </label>
+          <button type="submit" class="btn btn-accent full">Submit</button>
+        </form>
+        <p id="auth-message" class="auth-message"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
